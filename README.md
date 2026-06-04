@@ -2,7 +2,7 @@
 
 ---
 
-Software engineer from Poznań, Poland. 7 years in the game.
+Software engineer from Poznań, Poland. 7 years of expierience.
 
 I build web apps with **Ruby on Rails**, optimize databases, and recently started writing **Rust** when Ruby isn't fast enough.
 
